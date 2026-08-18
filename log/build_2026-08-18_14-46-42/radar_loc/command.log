@@ -1,0 +1,6 @@
+Invoking command in '/tmp/radar_loc_final_build/radar_loc': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ricky/ros2_ws/src/radar_location_code_full/radar_loc -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/tmp/radar_loc_final_install/radar_loc
+Invoked command in '/tmp/radar_loc_final_build/radar_loc' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ricky/ros2_ws/src/radar_location_code_full/radar_loc -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/tmp/radar_loc_final_install/radar_loc
+Invoking command in '/tmp/radar_loc_final_build/radar_loc': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /tmp/radar_loc_final_build/radar_loc -- -j24 -l24
+Invoked command in '/tmp/radar_loc_final_build/radar_loc' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /tmp/radar_loc_final_build/radar_loc -- -j24 -l24
+Invoking command in '/tmp/radar_loc_final_build/radar_loc': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /tmp/radar_loc_final_build/radar_loc
+Invoked command in '/tmp/radar_loc_final_build/radar_loc' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /tmp/radar_loc_final_build/radar_loc

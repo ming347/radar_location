@@ -1,0 +1,68 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Property Tree Widget:
+      Expanded:
+        - /Global Options1
+        - /West window1
+        - /South window1
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Grid
+      Cell Size: 1
+      Plane: XY
+      Plane Cell Count: 20
+      Color: 120; 120; 120
+      Alpha: 0.5
+      Line Style:
+        Value: Lines
+        Line Width: 0.03
+    - Class: rviz_default_plugins/LaserScan
+      Enabled: false
+      Name: Raw scan
+      Topic:
+        Value: /pavo2_scan
+      Size (Pixels): 2
+      Style: Flat Squares
+    - Class: rviz_default_plugins/PointCloud2
+      Enabled: true
+      Name: West window
+      Topic:
+        Value: /loc/west_window_points
+      Style: Points
+      Size (Pixels): 7
+      Size (m): 0.03
+      Color Transformer: FlatColor
+      FlatColor: 0; 255; 0
+      Alpha: 1
+    - Class: rviz_default_plugins/PointCloud2
+      Enabled: true
+      Name: South window
+      Topic:
+        Value: /loc/south_window_points
+      Style: Points
+      Size (Pixels): 7
+      Size (m): 0.03
+      Color Transformer: FlatColor
+      FlatColor: 255; 40; 40
+      Alpha: 1
+  Enabled: true
+  Global Options:
+    Background Color: 35; 35; 35
+    Fixed Frame: pavo2_frame
+    Frame Rate: 30
+  Name: root
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Scale: 10
+      Angle: 0
+      Value: TopDownOrtho (rviz)
+Window Geometry:
+  Height: 900
+  Width: 1300

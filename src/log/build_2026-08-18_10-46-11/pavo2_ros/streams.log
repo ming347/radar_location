@@ -1,0 +1,40 @@
+[0.012s] Invoking command in '/home/twod/ros2_ws/src/build/pavo2_ros': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/twod/ros2_ws/src/build/pavo2_ros -- -j16 -l16
+[0.085s] [35m[1mConsolidate compiler generated dependencies of target pavo2_pcd2_node[0m
+[0.086s] [35m[1mConsolidate compiler generated dependencies of target pavo2_pcd_node[0m
+[0.093s] [35m[1mConsolidate compiler generated dependencies of target pavo2_scan_node[0m
+[0.136s] [ 33%] Built target pavo2_pcd2_node
+[0.136s] [ 66%] Built target pavo2_pcd_node
+[0.138s] [100%] Built target pavo2_scan_node
+[0.150s] Invoked command in '/home/twod/ros2_ws/src/build/pavo2_ros' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/twod/ros2_ws/src/build/pavo2_ros -- -j16 -l16
+[0.159s] Invoking command in '/home/twod/ros2_ws/src/build/pavo2_ros': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/twod/ros2_ws/src/build/pavo2_ros
+[0.166s] -- Install configuration: "Release"
+[0.166s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_scan_node
+[0.166s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_pcd_node
+[0.167s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_pcd2_node
+[0.167s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch
+[0.167s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_scan.launch.py
+[0.167s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd2.launch.py
+[0.167s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd.launch.py
+[0.167s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_scan_view.launch.py
+[0.167s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd_view.launch.py
+[0.167s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd2_view.launch.py
+[0.167s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz
+[0.168s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_scan.rviz
+[0.168s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_pcd2.rviz
+[0.168s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_pcd.rviz
+[0.168s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/package_run_dependencies/pavo2_ros
+[0.168s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/parent_prefix_path/pavo2_ros
+[0.168s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/ament_prefix_path.sh
+[0.168s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/ament_prefix_path.dsv
+[0.168s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/path.sh
+[0.168s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/path.dsv
+[0.168s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.bash
+[0.168s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.sh
+[0.169s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.zsh
+[0.169s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.dsv
+[0.169s] -- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.dsv
+[0.169s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/packages/pavo2_ros
+[0.169s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/cmake/pavo2_rosConfig.cmake
+[0.169s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/cmake/pavo2_rosConfig-version.cmake
+[0.169s] -- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.xml
+[0.170s] Invoked command in '/home/twod/ros2_ws/src/build/pavo2_ros' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/twod/ros2_ws/src/build/pavo2_ros

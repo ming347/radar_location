@@ -1,0 +1,112 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found std_msgs: 4.9.2 (/opt/ros/humble/share/std_msgs/cmake)
+-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found std_srvs: 4.9.2 (/opt/ros/humble/share/std_srvs/cmake)
+-- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: 
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'cpplint' to check C / C++ code against the Google style
+-- Configured cpplint exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/twod/ros2_ws/src/build/pavo2_ros
+[  3%] [32mBuilding CXX object CMakeFiles/pavo2_scan_node.dir/src/pavo2_utils.cpp.o[0m
+[  7%] [32mBuilding CXX object CMakeFiles/pavo2_scan_node.dir/src/pavo2_scan_node.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/pavo2_pcd2_node.dir/sdk/src/pavo2_driver.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/pavo2_pcd2_node.dir/sdk/src/LdrAlgorithm.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/pavo2_pcd_node.dir/sdk/src/LdrAlgorithm.cpp.o[0m
+[ 22%] [32mBuilding CXX object CMakeFiles/pavo2_pcd_node.dir/src/pavo2_pcd_node.cpp.o[0m
+[ 29%] [32mBuilding CXX object CMakeFiles/pavo2_scan_node.dir/sdk/src/pavo2_filter.cpp.o[0m
+[ 29%] [32mBuilding CXX object CMakeFiles/pavo2_scan_node.dir/sdk/src/LdrAlgorithm.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/pavo2_pcd_node.dir/src/pavo2_utils.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/pavo2_pcd2_node.dir/src/pavo2_utils.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/pavo2_pcd_node.dir/sdk/src/pavo2_filter.cpp.o[0m
+[ 48%] [32mBuilding CXX object CMakeFiles/pavo2_pcd2_node.dir/sdk/src/pavo2_filter.cpp.o[0m
+[ 48%] [32mBuilding CXX object CMakeFiles/pavo2_scan_node.dir/sdk/src/pavo2_driver.cpp.o[0m
+[ 51%] [32mBuilding CXX object CMakeFiles/pavo2_pcd_node.dir/sdk/src/pavo2_driver.cpp.o[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/pavo2_pcd2_node.dir/src/pavo2_pcd2_node.cpp.o[0m
+[ 59%] [32mBuilding CXX object CMakeFiles/pavo2_pcd2_node.dir/sdk/src/pavo2_handle.cpp.o[0m
+[ 62%] [32mBuilding CXX object CMakeFiles/pavo2_pcd2_node.dir/sdk/src/pavo2_handletcp.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/pavo2_pcd_node.dir/sdk/src/pavo2_handle.cpp.o[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/pavo2_pcd2_node.dir/sdk/src/pavo2_nettcp.cpp.o[0m
+[ 74%] [32mBuilding CXX object CMakeFiles/pavo2_scan_node.dir/sdk/src/pavo2_handle.cpp.o[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/pavo2_scan_node.dir/sdk/src/pavo2_nettcp.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/pavo2_scan_node.dir/sdk/src/pavo2_handletcp.cpp.o[0m
+[ 85%] [32mBuilding CXX object CMakeFiles/pavo2_pcd_node.dir/sdk/src/pavo2_handletcp.cpp.o[0m
+[ 88%] [32mBuilding CXX object CMakeFiles/pavo2_pcd_node.dir/sdk/src/pavo2_nettcp.cpp.o[0m
+[ 92%] [32m[1mLinking CXX executable pavo2_pcd_node[0m
+[ 92%] Built target pavo2_pcd_node
+[ 96%] [32m[1mLinking CXX executable pavo2_scan_node[0m
+[ 96%] Built target pavo2_scan_node
+[100%] [32m[1mLinking CXX executable pavo2_pcd2_node[0m
+[100%] Built target pavo2_pcd2_node
+-- Install configuration: "Release"
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_scan_node
+-- Set runtime path of "/home/twod/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_scan_node" to ""
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_pcd_node
+-- Set runtime path of "/home/twod/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_pcd_node" to ""
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_pcd2_node
+-- Set runtime path of "/home/twod/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_pcd2_node" to ""
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_scan.launch.py
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd2.launch.py
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd.launch.py
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_scan_view.launch.py
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd_view.launch.py
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd2_view.launch.py
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_scan.rviz
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_pcd2.rviz
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_pcd.rviz
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/package_run_dependencies/pavo2_ros
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/parent_prefix_path/pavo2_ros
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/ament_prefix_path.sh
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/ament_prefix_path.dsv
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/path.sh
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/path.dsv
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.bash
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.sh
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.zsh
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.dsv
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.dsv
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/packages/pavo2_ros
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/cmake/pavo2_rosConfig.cmake
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/cmake/pavo2_rosConfig-version.cmake
+-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.xml

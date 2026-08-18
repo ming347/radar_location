@@ -1,0 +1,37 @@
+[0.074s] Invoking command in '/home/ricky/ros2_ws/src/build/pavo2_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ricky/ros2_ws/src/build/pavo2_ros -- -j24 -l24
+[0.432s] [ 33%] Built target pavo2_pcd2_node
+[0.437s] [ 66%] Built target pavo2_pcd_node
+[0.449s] [100%] Built target pavo2_scan_node
+[0.570s] Invoked command in '/home/ricky/ros2_ws/src/build/pavo2_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ricky/ros2_ws/src/build/pavo2_ros -- -j24 -l24
+[0.580s] Invoking command in '/home/ricky/ros2_ws/src/build/pavo2_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ricky/ros2_ws/src/build/pavo2_ros
+[0.628s] -- Install configuration: "Release"
+[0.629s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_scan_node
+[0.629s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_pcd_node
+[0.629s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_pcd2_node
+[0.630s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch
+[0.630s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_scan_view.launch.py
+[0.630s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd2.launch.py
+[0.631s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd2_view.launch.py
+[0.631s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd.launch.py
+[0.631s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd_view.launch.py
+[0.635s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_scan.launch.py
+[0.636s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz
+[0.637s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_pcd.rviz
+[0.637s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_scan.rviz
+[0.638s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_pcd2.rviz
+[0.638s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/package_run_dependencies/pavo2_ros
+[0.638s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/parent_prefix_path/pavo2_ros
+[0.639s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/ament_prefix_path.sh
+[0.639s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/ament_prefix_path.dsv
+[0.639s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/path.sh
+[0.639s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/path.dsv
+[0.640s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.bash
+[0.640s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.sh
+[0.640s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.zsh
+[0.641s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.dsv
+[0.641s] -- Installing: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.dsv
+[0.641s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/packages/pavo2_ros
+[0.642s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/cmake/pavo2_rosConfig.cmake
+[0.642s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/cmake/pavo2_rosConfig-version.cmake
+[0.642s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.xml
+[0.752s] Invoked command in '/home/ricky/ros2_ws/src/build/pavo2_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ricky/ros2_ws/src/build/pavo2_ros

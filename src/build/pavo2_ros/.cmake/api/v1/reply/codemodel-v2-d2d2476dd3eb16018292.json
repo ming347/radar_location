@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-66383b59f41b98e41163.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "pavo2_ros",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "pavo2_pcd2_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pavo2_pcd2_node-Release-643eca7f4e9db8e8267d.json",
+					"name" : "pavo2_pcd2_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pavo2_pcd_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pavo2_pcd_node-Release-af595d3317727b240039.json",
+					"name" : "pavo2_pcd_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pavo2_ros_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pavo2_ros_uninstall-Release-86983d0ba3c79925bcf7.json",
+					"name" : "pavo2_ros_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pavo2_scan_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pavo2_scan_node-Release-70c027f911baea04f932.json",
+					"name" : "pavo2_scan_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-d9dc2d587c66585a756b.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ricky/ros2_ws/src/build/pavo2_ros",
+		"source" : "/home/ricky/ros2_ws/src/radar_location_code_full/pavo2_ros2_v1.5.2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

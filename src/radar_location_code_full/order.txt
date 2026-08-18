@@ -1,0 +1,73 @@
+========================================================================
+雷达定位项目 · 真实 Pavo2 直连测试 · 命令速查（按使用顺序）
+项目：~/ros2_ws/src/radar_location_code_full
+代码包：~/ros2_ws/src/radar_loc/（C++：localize_demo / localize_view / keyboard_straight）
+驱动包：~/ros2_ws/src/pavo2_ros2_v1.5.2/（pavo2_ros）
+标定数据：config/calib.yaml（两套方案 sw=西南角 / se=东南角，改它不用重编译）
+========================================================================
+
+【0】每次新开终端先 source 环境
+    source /opt/ros/humble/setup.bash
+    source ~/ros2_ws/src/install/setup.bash
+
+【1】编译（改了 C++ 代码后；工作区根 = ~/ros2_ws/src）
+    cd ~/ros2_ws/src
+    colcon build --packages-select radar_loc --base-paths radar_location_code_full --cmake-args -DPython3_EXECUTABLE=/usr/bin/python3
+    # 必须指定系统 python3（conda 的缺 catkin_pkg）
+    # 报 ModuleNotFoundError 时：rm -rf build/radar_loc 再编
+    # 改 launch / yaml / 标定脚本 不需要编译
+
+【2】网络（雷达直连本机网卡）
+    ip -4 addr show                                    # 网卡 enp1s0 = 192.168.0.221/24
+    ping 192.168.0.220                                 # 雷达 IP，能通再继续
+    # 雷达 IP 用 Simiview 设；改了 IP 就改 launch 的 lidar_ip 参数（默认 .220）
+
+【3】一键启动：驱动 + 定位 + 可视化（corner 选启动角落）
+    cd ~/ros2_ws/src/radar_location_code_full
+    ros2 launch launch/real_radar.launch.py corner:=sw     # 西南角启动（默认）
+    ros2 launch launch/real_radar.launch.py corner:=se     # 东南角启动
+    # 窗口角度从 config/calib.yaml 的 scenarios.<corner> 读取
+    # 不开可视化：show_view:=false；覆盖雷达 IP：lidar_ip:=192.168.1.50
+    # 临时覆盖窗口：west_min_deg:=150 ...（显式给则优先于 yaml）
+
+【4】装车标定（提前做，每套角落一次；机器人放在能看到两墙的位置，距离不限）
+    ros2 launch launch/real_radar.launch.py show_view:=false
+    python3 scripts/calib_windows.py --scenario sw     # 在西南角 → 片段贴 sw 组
+    python3 scripts/calib_windows.py --scenario se     # 在东南角 → 片段贴 se 组
+    # 脚本按期望角（sw: y≈180°/x≈270°；se: y≈180°/x≈90°）自动匹配墙段
+    # 手动填：config/calib.yaml → 改完重启 launch（不用重编译）
+
+【5】定位输出（localize_demo，每 100 帧 1 行 ≈ 1Hz）
+    [定位] x=.. y=.. 南=N 西=N
+    # x = 到 y 轴墙距离，y = 到 x 轴墙距离，恒为正
+    # 无 odom → 没有"真/差"对比段，正常
+    # 窗口方向能看到两墙即可启动（距离不限，西走廊测距直接起）；窗口内点不足会打印警告
+
+【6】看数据 / 验证
+    ros2 topic echo /pavo2_scan --once        # 雷达原始数据（有 ranges 即正常）
+    ros2 run radar_loc localize_view          # OpenCV 可视化（左点云 / 右墙线+红点=位置）
+    # 静止时用卷尺量到两墙距离，对比 localize_demo 输出（静态精度量级 ~cm）
+
+【7】单独起驱动（不用一键 launch 时）
+    ros2 launch pavo2_ros pavo2_scan.launch.py              # 只起驱动
+    ros2 launch pavo2_ros pavo2_scan_view.launch.py         # 驱动 + rviz 看扫描
+
+【8】遥控（备用；真车运动控制待接入，目前只发 /cmd_vel）
+    ros2 run radar_loc keyboard_straight
+    # w/s 前进后退、a/d 左右横移（不旋转）、q/e 变速、空格急停、Ctrl+C 退出
+
+【9】进程管理（杀进程用精确名，别用 pkill -f 模式！会匹配到自己的 shell）
+    pgrep -x pavo2_scan_node                  # 检查驱动
+    pkill -x localize_demo / localize_view / keyboard_straight / pavo2_scan_node
+    pkill -9 -x <名字>                          # 杀不掉的残留进程
+
+【10】要点
+    - 雷达倒装 → 盲区在发布角 0°±40°；窗口按发布角填（yaml 改，不用编译）
+    - 两套方案：sw=西南角（x 轴墙 ≈270°）、se=东南角（x 轴墙 ≈90°），y 轴墙都 ≈180°
+    - 建系不限制启动距离（墙按角度窗口定向：角落、西走廊几米~几十米都能起）；
+      跟踪仍有 0.5m/帧跳变上限（防平行墙瞬移），两者不混用
+    - 定位零 IMU/odom 依赖，坐标系 = 两墙交点为原点，坐标恒正（两套都成立）
+    - 装车方向未知/换场地 → 先跑 calib_windows.py --scenario <corner> 实测窗口
+    - 改回正装后盲区回 ±180°：重新标定即可，代码不用动
+    - 真机适配 todo：printf 换成串口发送（$EST,x,y\r\n 之类）；可接卡尔曼/均值滤波
+========================================================================

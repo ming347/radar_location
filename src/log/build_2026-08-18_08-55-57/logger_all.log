@@ -1,0 +1,280 @@
+[0.065s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.065s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x750cc8aab520>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x750cc8aab0d0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x750cc8aab0d0>>)
+[0.153s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.153s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.153s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.153s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.153s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.153s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.153s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/twod/ros2_ws/src'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full) by extension 'ignore_ament_install'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full) by extensions ['colcon_pkg']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full) by extension 'colcon_pkg'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full) by extensions ['colcon_meta']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full) by extension 'colcon_meta'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full) by extensions ['ros']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full) by extension 'ros'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full) by extensions ['cmake', 'python']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full) by extension 'cmake'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full) by extension 'python'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full) by extensions ['python_setup_py']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full) by extension 'python_setup_py'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/config) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/config) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/config) by extension 'ignore_ament_install'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/config) by extensions ['colcon_pkg']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/config) by extension 'colcon_pkg'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/config) by extensions ['colcon_meta']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/config) by extension 'colcon_meta'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/config) by extensions ['ros']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/config) by extension 'ros'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/config) by extensions ['cmake', 'python']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/config) by extension 'cmake'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/config) by extension 'python'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/config) by extensions ['python_setup_py']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/config) by extension 'python_setup_py'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch) by extension 'ignore_ament_install'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch) by extensions ['colcon_pkg']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch) by extension 'colcon_pkg'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch) by extensions ['colcon_meta']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch) by extension 'colcon_meta'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch) by extensions ['ros']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch) by extension 'ros'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch) by extensions ['cmake', 'python']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch) by extension 'cmake'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch) by extension 'python'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch) by extensions ['python_setup_py']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch) by extension 'python_setup_py'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch/__pycache__) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch/__pycache__) by extension 'ignore_ament_install'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch/__pycache__) by extensions ['colcon_pkg']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch/__pycache__) by extension 'colcon_pkg'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch/__pycache__) by extensions ['colcon_meta']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch/__pycache__) by extension 'colcon_meta'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch/__pycache__) by extensions ['ros']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch/__pycache__) by extension 'ros'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch/__pycache__) by extensions ['cmake', 'python']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch/__pycache__) by extension 'cmake'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch/__pycache__) by extension 'python'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch/__pycache__) by extensions ['python_setup_py']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/launch/__pycache__) by extension 'python_setup_py'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/pavo2_ros2_v1.5.2) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/pavo2_ros2_v1.5.2) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/pavo2_ros2_v1.5.2) by extension 'ignore_ament_install'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/pavo2_ros2_v1.5.2) by extensions ['colcon_pkg']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/pavo2_ros2_v1.5.2) by extension 'colcon_pkg'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/pavo2_ros2_v1.5.2) by extensions ['colcon_meta']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/pavo2_ros2_v1.5.2) by extension 'colcon_meta'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/pavo2_ros2_v1.5.2) by extensions ['ros']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/pavo2_ros2_v1.5.2) by extension 'ros'
+[0.165s] DEBUG:colcon.colcon_core.package_identification:Package 'radar_location_code_full/pavo2_ros2_v1.5.2' with type 'ros.ament_cmake' and name 'pavo2_ros'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/radar_loc) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/radar_loc) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/radar_loc) by extension 'ignore_ament_install'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/radar_loc) by extensions ['colcon_pkg']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/radar_loc) by extension 'colcon_pkg'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/radar_loc) by extensions ['colcon_meta']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/radar_loc) by extension 'colcon_meta'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/radar_loc) by extensions ['ros']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/radar_loc) by extension 'ros'
+[0.166s] DEBUG:colcon.colcon_core.package_identification:Package 'radar_location_code_full/radar_loc' with type 'ros.ament_cmake' and name 'radar_loc'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts) by extensions ['ignore', 'ignore_ament_install']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts) by extension 'ignore'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts) by extension 'ignore_ament_install'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts) by extensions ['colcon_pkg']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts) by extension 'colcon_pkg'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts) by extensions ['colcon_meta']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts) by extension 'colcon_meta'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts) by extensions ['ros']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts) by extension 'ros'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts) by extensions ['cmake', 'python']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts) by extension 'cmake'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts) by extension 'python'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts) by extensions ['python_setup_py']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts) by extension 'python_setup_py'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts/__pycache__) by extension 'ignore'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts/__pycache__) by extension 'ignore_ament_install'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts/__pycache__) by extensions ['colcon_pkg']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts/__pycache__) by extension 'colcon_pkg'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts/__pycache__) by extensions ['colcon_meta']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts/__pycache__) by extension 'colcon_meta'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts/__pycache__) by extensions ['ros']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts/__pycache__) by extension 'ros'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts/__pycache__) by extensions ['cmake', 'python']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts/__pycache__) by extension 'cmake'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts/__pycache__) by extension 'python'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts/__pycache__) by extensions ['python_setup_py']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(radar_location_code_full/scripts/__pycache__) by extension 'python_setup_py'
+[0.167s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.167s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.167s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.167s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.167s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.180s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.180s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.180s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/twod/ros2_ws/src/install/pavo2_ros' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.181s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/twod/ros2_ws/src/install
+[0.181s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 273 installed packages in /opt/ros/humble
+[0.183s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'pavo2_ros' build argument 'cmake_args' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'pavo2_ros' build argument 'cmake_target' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'pavo2_ros' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'pavo2_ros' build argument 'cmake_clean_cache' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'pavo2_ros' build argument 'cmake_clean_first' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'pavo2_ros' build argument 'cmake_force_configure' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'pavo2_ros' build argument 'ament_cmake_args' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'pavo2_ros' build argument 'catkin_cmake_args' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'pavo2_ros' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.212s] DEBUG:colcon.colcon_core.verb:Building package 'pavo2_ros' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/twod/ros2_ws/src/build/pavo2_ros', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/twod/ros2_ws/src/install/pavo2_ros', 'merge_install': False, 'path': '/home/twod/ros2_ws/src/radar_location_code_full/pavo2_ros2_v1.5.2', 'symlink_install': False, 'test_result_base': None}
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'radar_loc' build argument 'cmake_args' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'radar_loc' build argument 'cmake_target' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'radar_loc' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'radar_loc' build argument 'cmake_clean_cache' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'radar_loc' build argument 'cmake_clean_first' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'radar_loc' build argument 'cmake_force_configure' from command line to 'False'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'radar_loc' build argument 'ament_cmake_args' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'radar_loc' build argument 'catkin_cmake_args' from command line to 'None'
+[0.212s] Level 5:colcon.colcon_core.verb:set package 'radar_loc' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.212s] DEBUG:colcon.colcon_core.verb:Building package 'radar_loc' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/twod/ros2_ws/src/build/radar_loc', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/twod/ros2_ws/src/install/radar_loc', 'merge_install': False, 'path': '/home/twod/ros2_ws/src/radar_location_code_full/radar_loc', 'symlink_install': False, 'test_result_base': None}
+[0.212s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.213s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.214s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/twod/ros2_ws/src/radar_location_code_full/pavo2_ros2_v1.5.2' with build type 'ament_cmake'
+[0.214s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/twod/ros2_ws/src/radar_location_code_full/pavo2_ros2_v1.5.2'
+[0.215s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.215s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.215s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.217s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/twod/ros2_ws/src/radar_location_code_full/radar_loc' with build type 'ament_cmake'
+[0.217s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/twod/ros2_ws/src/radar_location_code_full/radar_loc'
+[0.218s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.218s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.222s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/twod/ros2_ws/src/build/pavo2_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/twod/ros2_ws/src/radar_location_code_full/pavo2_ros2_v1.5.2 -DCMAKE_INSTALL_PREFIX=/home/twod/ros2_ws/src/install/pavo2_ros
+[0.224s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/twod/ros2_ws/src/build/radar_loc': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/twod/ros2_ws/src/radar_location_code_full/radar_loc -DCMAKE_INSTALL_PREFIX=/home/twod/ros2_ws/src/install/radar_loc
+[1.351s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/twod/ros2_ws/src/build/pavo2_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/twod/ros2_ws/src/radar_location_code_full/pavo2_ros2_v1.5.2 -DCMAKE_INSTALL_PREFIX=/home/twod/ros2_ws/src/install/pavo2_ros
+[1.353s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/twod/ros2_ws/src/build/pavo2_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/twod/ros2_ws/src/build/pavo2_ros -- -j16 -l16
+[1.587s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/twod/ros2_ws/src/build/radar_loc' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/twod/ros2_ws/src/radar_location_code_full/radar_loc -DCMAKE_INSTALL_PREFIX=/home/twod/ros2_ws/src/install/radar_loc
+[1.589s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/twod/ros2_ws/src/build/radar_loc': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/twod/ros2_ws/src/build/radar_loc -- -j16 -l16
+[9.329s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/twod/ros2_ws/src/build/pavo2_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/twod/ros2_ws/src/build/pavo2_ros -- -j16 -l16
+[9.340s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/twod/ros2_ws/src/build/pavo2_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/twod/ros2_ws/src/build/pavo2_ros
+[9.353s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pavo2_ros)
+[9.354s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/twod/ros2_ws/src/build/pavo2_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/twod/ros2_ws/src/build/pavo2_ros
+[9.356s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/pavo2_ros' for CMake module files
+[9.357s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/pavo2_ros' for CMake config files
+[9.357s] Level 1:colcon.colcon_core.shell:create_environment_hook('pavo2_ros', 'cmake_prefix_path')
+[9.358s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/hook/cmake_prefix_path.ps1'
+[9.358s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/hook/cmake_prefix_path.dsv'
+[9.359s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/hook/cmake_prefix_path.sh'
+[9.359s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/pavo2_ros/lib'
+[9.360s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/pavo2_ros/bin'
+[9.360s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/pavo2_ros/lib/pkgconfig/pavo2_ros.pc'
+[9.360s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/pavo2_ros/lib/python3.10/site-packages'
+[9.360s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/pavo2_ros/bin'
+[9.361s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.ps1'
+[9.362s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.dsv'
+[9.362s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.sh'
+[9.362s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.bash'
+[9.363s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.zsh'
+[9.363s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/twod/ros2_ws/src/install/pavo2_ros/share/colcon-core/packages/pavo2_ros)
+[9.364s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pavo2_ros)
+[9.364s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/pavo2_ros' for CMake module files
+[9.364s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/pavo2_ros' for CMake config files
+[9.364s] Level 1:colcon.colcon_core.shell:create_environment_hook('pavo2_ros', 'cmake_prefix_path')
+[9.364s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/hook/cmake_prefix_path.ps1'
+[9.365s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/hook/cmake_prefix_path.dsv'
+[9.365s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/hook/cmake_prefix_path.sh'
+[9.365s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/pavo2_ros/lib'
+[9.365s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/pavo2_ros/bin'
+[9.365s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/pavo2_ros/lib/pkgconfig/pavo2_ros.pc'
+[9.365s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/pavo2_ros/lib/python3.10/site-packages'
+[9.366s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/pavo2_ros/bin'
+[9.366s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.ps1'
+[9.366s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.dsv'
+[9.366s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.sh'
+[9.367s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.bash'
+[9.367s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.zsh'
+[9.367s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/twod/ros2_ws/src/install/pavo2_ros/share/colcon-core/packages/pavo2_ros)
+[13.362s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/twod/ros2_ws/src/build/radar_loc' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/twod/ros2_ws/src/build/radar_loc -- -j16 -l16
+[13.365s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/twod/ros2_ws/src/build/radar_loc': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/twod/ros2_ws/src/build/radar_loc
+[13.393s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(radar_loc)
+[13.393s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/twod/ros2_ws/src/build/radar_loc' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/twod/ros2_ws/src/build/radar_loc
+[13.393s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/radar_loc' for CMake module files
+[13.394s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/radar_loc' for CMake config files
+[13.394s] Level 1:colcon.colcon_core.shell:create_environment_hook('radar_loc', 'cmake_prefix_path')
+[13.394s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/hook/cmake_prefix_path.ps1'
+[13.394s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/hook/cmake_prefix_path.dsv'
+[13.394s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/hook/cmake_prefix_path.sh'
+[13.395s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/radar_loc/lib'
+[13.395s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/radar_loc/bin'
+[13.395s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/radar_loc/lib/pkgconfig/radar_loc.pc'
+[13.395s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/radar_loc/lib/python3.10/site-packages'
+[13.395s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/radar_loc/bin'
+[13.395s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/package.ps1'
+[13.396s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/package.dsv'
+[13.396s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/package.sh'
+[13.396s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/package.bash'
+[13.396s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/package.zsh'
+[13.396s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/twod/ros2_ws/src/install/radar_loc/share/colcon-core/packages/radar_loc)
+[13.397s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(radar_loc)
+[13.397s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/radar_loc' for CMake module files
+[13.397s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/radar_loc' for CMake config files
+[13.397s] Level 1:colcon.colcon_core.shell:create_environment_hook('radar_loc', 'cmake_prefix_path')
+[13.397s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/hook/cmake_prefix_path.ps1'
+[13.398s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/hook/cmake_prefix_path.dsv'
+[13.398s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/hook/cmake_prefix_path.sh'
+[13.398s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/radar_loc/lib'
+[13.398s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/radar_loc/bin'
+[13.398s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/radar_loc/lib/pkgconfig/radar_loc.pc'
+[13.399s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/radar_loc/lib/python3.10/site-packages'
+[13.399s] Level 1:colcon.colcon_core.environment:checking '/home/twod/ros2_ws/src/install/radar_loc/bin'
+[13.399s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/package.ps1'
+[13.399s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/package.dsv'
+[13.400s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/package.sh'
+[13.400s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/package.bash'
+[13.400s] INFO:colcon.colcon_core.shell:Creating package script '/home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/package.zsh'
+[13.400s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/twod/ros2_ws/src/install/radar_loc/share/colcon-core/packages/radar_loc)
+[13.400s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[13.401s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[13.401s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[13.401s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[13.406s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[13.406s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[13.406s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[13.415s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[13.416s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/twod/ros2_ws/src/install/local_setup.ps1'
+[13.417s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/twod/ros2_ws/src/install/_local_setup_util_ps1.py'
+[13.418s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/twod/ros2_ws/src/install/setup.ps1'
+[13.419s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/twod/ros2_ws/src/install/local_setup.sh'
+[13.419s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/twod/ros2_ws/src/install/_local_setup_util_sh.py'
+[13.419s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/twod/ros2_ws/src/install/setup.sh'
+[13.420s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/twod/ros2_ws/src/install/local_setup.bash'
+[13.420s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/twod/ros2_ws/src/install/setup.bash'
+[13.421s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/twod/ros2_ws/src/install/local_setup.zsh'
+[13.421s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/twod/ros2_ws/src/install/setup.zsh'

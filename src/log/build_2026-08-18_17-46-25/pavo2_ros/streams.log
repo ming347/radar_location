@@ -1,0 +1,71 @@
+[0.080s] Invoking command in '/home/ricky/ros2_ws/src/build/pavo2_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ricky/ros2_ws/src/radar_location_code_full/pavo2_ros2_v1.5.2 -DCMAKE_INSTALL_PREFIX=/home/ricky/ros2_ws/src/install/pavo2_ros
+[0.148s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.919s] -- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+[1.075s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.091s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.127s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.186s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.262s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.400s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[1.559s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.568s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.196s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.433s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[2.505s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[2.686s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.151s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.162s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.165s] -- Configured cppcheck include dirs: /home/ricky/ros2_ws/src/radar_location_code_full/pavo2_ros2_v1.5.2/./sdk/include;/home/ricky/ros2_ws/src/radar_location_code_full/pavo2_ros2_v1.5.2/./sdk/src
+[3.165s] -- Configured cppcheck exclude dirs and/or files: 
+[3.174s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.175s] -- Configured cpplint exclude dirs and/or files: 
+[3.177s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.181s] -- Added test 'lint_cmake' to check CMake code style
+[3.185s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.194s] -- Added test 'uncrustify' to check C / C++ code style
+[3.194s] -- Configured uncrustify additional arguments: 
+[3.197s] -- Added test 'xmllint' to check XML markup files
+[3.201s] -- Configuring done
+[3.306s] -- Generating done
+[3.350s] -- Build files have been written to: /home/ricky/ros2_ws/src/build/pavo2_ros
+[3.390s] Invoked command in '/home/ricky/ros2_ws/src/build/pavo2_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ricky/ros2_ws/src/radar_location_code_full/pavo2_ros2_v1.5.2 -DCMAKE_INSTALL_PREFIX=/home/ricky/ros2_ws/src/install/pavo2_ros
+[3.404s] Invoking command in '/home/ricky/ros2_ws/src/build/pavo2_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ricky/ros2_ws/src/build/pavo2_ros -- -j24 -l24
+[3.646s] [35m[1mConsolidate compiler generated dependencies of target pavo2_scan_node[0m
+[3.649s] [35m[1mConsolidate compiler generated dependencies of target pavo2_pcd_node[0m
+[3.649s] [35m[1mConsolidate compiler generated dependencies of target pavo2_pcd2_node[0m
+[3.793s] [ 33%] Built target pavo2_pcd2_node
+[3.795s] [ 66%] Built target pavo2_scan_node
+[3.796s] [100%] Built target pavo2_pcd_node
+[3.859s] Invoked command in '/home/ricky/ros2_ws/src/build/pavo2_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ricky/ros2_ws/src/build/pavo2_ros -- -j24 -l24
+[3.916s] Invoking command in '/home/ricky/ros2_ws/src/build/pavo2_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ricky/ros2_ws/src/build/pavo2_ros
+[3.956s] -- Install configuration: "Release"
+[3.958s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_scan_node
+[3.959s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_pcd_node
+[3.961s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_pcd2_node
+[3.963s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch
+[3.964s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_scan_view.launch.py
+[3.964s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd2.launch.py
+[3.964s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd2_view.launch.py
+[3.965s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd.launch.py
+[3.965s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd_view.launch.py
+[3.965s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_scan.launch.py
+[3.965s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz
+[3.968s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_pcd.rviz
+[3.968s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_scan.rviz
+[3.969s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_pcd2.rviz
+[3.969s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/package_run_dependencies/pavo2_ros
+[3.969s] -- Installing: /home/ricky/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/parent_prefix_path/pavo2_ros
+[3.970s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/ament_prefix_path.sh
+[3.970s] -- Installing: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/ament_prefix_path.dsv
+[3.970s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/path.sh
+[3.971s] -- Installing: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/path.dsv
+[3.971s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.bash
+[3.971s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.sh
+[3.971s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.zsh
+[3.972s] -- Installing: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.dsv
+[3.972s] -- Installing: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.dsv
+[3.972s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/packages/pavo2_ros
+[3.972s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/cmake/pavo2_rosConfig.cmake
+[3.973s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/cmake/pavo2_rosConfig-version.cmake
+[3.973s] -- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.xml
+[3.980s] Invoked command in '/home/ricky/ros2_ws/src/build/pavo2_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ricky/ros2_ws/src/build/pavo2_ros

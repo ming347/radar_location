@@ -1,0 +1,415 @@
+[0.000000] (-) TimerEvent: {}
+[0.000588] (-) JobUnselected: {'identifier': 'pavo2_ros'}
+[0.000876] (radar_loc) JobQueued: {'identifier': 'radar_loc', 'dependencies': OrderedDict()}
+[0.003110] (radar_loc) JobStarted: {'identifier': 'radar_loc'}
+[0.053700] (radar_loc) JobProgress: {'identifier': 'radar_loc', 'progress': 'cmake'}
+[0.065753] (radar_loc) JobProgress: {'identifier': 'radar_loc', 'progress': 'build'}
+[0.066179] (radar_loc) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ricky/ros2_ws/src/build/radar_loc', '--', '-j24', '-l24'], 'cwd': '/home/ricky/ros2_ws/src/build/radar_loc', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CODEX_CI', '1'), ('USER', 'ricky'), ('LC_TIME', 'zh_CN.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'Codex Desktop'), ('CODEX_SHELL', '1'), ('XDG_SESSION_TYPE', 'x11'), ('NODE_REPL_TRUSTED_BROWSER_CLIENT_SHA256S', '9230e2bd8b24b7ac7a0ba6774c64bf0d78ecdabbdd91d0ed627b02a587bae2df'), ('LOG_FORMAT', 'json'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ricky'), ('CHROME_DESKTOP', 'chatgpt.desktop'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/ricky/ros2_ws'), ('DISABLE_AUTO_UPDATE', 'true'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1958'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '2502'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('_CONDA_ROOT', '/home/ricky/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '16502'), ('CODEX_PERMISSION_PROFILE', ':workspace'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('ZSH_TMUX_AUTOSTARTED', 'true'), ('LOGNAME', 'ricky'), ('JOURNAL_STREAM', '8:31762'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('USERNAME', 'ricky'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('NODE_REPL_TRUSTED_CODE_PATHS', '/home/ricky/.codex:/usr/lib/chatgpt/resources/cua_node/lib/node_modules'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/ricky/.codex/tmp/arg0/codex-arg0sMaMkQ:/home/ricky/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/opt/ros/humble/bin:/home/ricky/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ricky/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/usr/lib/chatgpt/resources'), ('SESSION_MANAGER', 'local/WP:@/tmp/.ICE-unix/2322,unix/WP:/tmp/.ICE-unix/2322'), ('CODEX_SESSION_ID', '01a01392-2df6-73c2-8ed8-5d686fc2edf1'), ('INVOCATION_ID', '6a7928488b6d423b8f8b5e983f72a339'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('BROWSER_USE_AVAILABLE_BACKENDS', 'chrome,iab'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/ricky/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:b7e409fa-5d4e-4b0e-a7cf-3664e652d08b'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '01a01392-2df6-73c2-8ed8-5d686fc2edf1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/ricky/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/ricky/ros2_ws/src/build/radar_loc'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CONDA_EXE', '/home/ricky/miniconda3/bin/conda'), ('ZSH_TMUX_AUTOSTART', 'false'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.096208] (-) TimerEvent: {}
+[0.197163] (-) TimerEvent: {}
+[0.297958] (-) TimerEvent: {}
+[0.360330] (radar_loc) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target localize_demo\n'}
+[0.398387] (-) TimerEvent: {}
+[0.410053] (radar_loc) StdoutLine: {'line': b'[ 16%] Built target keyboard_straight\n'}
+[0.411429] (radar_loc) StdoutLine: {'line': b'[ 33%] Built target serial_sender\n'}
+[0.413242] (radar_loc) StdoutLine: {'line': b'[ 50%] Built target pick_sender\n'}
+[0.427979] (radar_loc) StdoutLine: {'line': b'[ 58%] Building CXX object CMakeFiles/color_out_detector.dir/src/color_out_detector.cpp.o\n'}
+[0.439440] (radar_loc) StdoutLine: {'line': b'[ 75%] Built target localize_view\n'}
+[0.456375] (radar_loc) StdoutLine: {'line': b'[ 91%] Built target localize_demo\n'}
+[0.498753] (-) TimerEvent: {}
+[0.599561] (-) TimerEvent: {}
+[0.700424] (-) TimerEvent: {}
+[0.801253] (-) TimerEvent: {}
+[0.902039] (-) TimerEvent: {}
+[1.002880] (-) TimerEvent: {}
+[1.103715] (-) TimerEvent: {}
+[1.204462] (-) TimerEvent: {}
+[1.305253] (-) TimerEvent: {}
+[1.405998] (-) TimerEvent: {}
+[1.506788] (-) TimerEvent: {}
+[1.607517] (-) TimerEvent: {}
+[1.708207] (-) TimerEvent: {}
+[1.808803] (-) TimerEvent: {}
+[1.909478] (-) TimerEvent: {}
+[2.010291] (-) TimerEvent: {}
+[2.111207] (-) TimerEvent: {}
+[2.211992] (-) TimerEvent: {}
+[2.312892] (-) TimerEvent: {}
+[2.414008] (-) TimerEvent: {}
+[2.514886] (-) TimerEvent: {}
+[2.615523] (-) TimerEvent: {}
+[2.716206] (-) TimerEvent: {}
+[2.816885] (-) TimerEvent: {}
+[2.917671] (-) TimerEvent: {}
+[3.018405] (-) TimerEvent: {}
+[3.119236] (-) TimerEvent: {}
+[3.220135] (-) TimerEvent: {}
+[3.321168] (-) TimerEvent: {}
+[3.422089] (-) TimerEvent: {}
+[3.523206] (-) TimerEvent: {}
+[3.624000] (-) TimerEvent: {}
+[3.724857] (-) TimerEvent: {}
+[3.825668] (-) TimerEvent: {}
+[3.926458] (-) TimerEvent: {}
+[4.027280] (-) TimerEvent: {}
+[4.128364] (-) TimerEvent: {}
+[4.229475] (-) TimerEvent: {}
+[4.330370] (-) TimerEvent: {}
+[4.431206] (-) TimerEvent: {}
+[4.531883] (-) TimerEvent: {}
+[4.632484] (-) TimerEvent: {}
+[4.733255] (-) TimerEvent: {}
+[4.834006] (-) TimerEvent: {}
+[4.934668] (-) TimerEvent: {}
+[5.035344] (-) TimerEvent: {}
+[5.137134] (-) TimerEvent: {}
+[5.237925] (-) TimerEvent: {}
+[5.338872] (-) TimerEvent: {}
+[5.439596] (-) TimerEvent: {}
+[5.540263] (-) TimerEvent: {}
+[5.640944] (-) TimerEvent: {}
+[5.741743] (-) TimerEvent: {}
+[5.842389] (-) TimerEvent: {}
+[5.943212] (-) TimerEvent: {}
+[6.043968] (-) TimerEvent: {}
+[6.144710] (-) TimerEvent: {}
+[6.245548] (-) TimerEvent: {}
+[6.346471] (-) TimerEvent: {}
+[6.447451] (-) TimerEvent: {}
+[6.548136] (-) TimerEvent: {}
+[6.648868] (-) TimerEvent: {}
+[6.749581] (-) TimerEvent: {}
+[6.850290] (-) TimerEvent: {}
+[6.951028] (-) TimerEvent: {}
+[7.051775] (-) TimerEvent: {}
+[7.152416] (-) TimerEvent: {}
+[7.253171] (-) TimerEvent: {}
+[7.353861] (-) TimerEvent: {}
+[7.454586] (-) TimerEvent: {}
+[7.555594] (-) TimerEvent: {}
+[7.656300] (-) TimerEvent: {}
+[7.757182] (-) TimerEvent: {}
+[7.858078] (-) TimerEvent: {}
+[7.959094] (-) TimerEvent: {}
+[8.060016] (-) TimerEvent: {}
+[8.161027] (-) TimerEvent: {}
+[8.261871] (-) TimerEvent: {}
+[8.362808] (-) TimerEvent: {}
+[8.463575] (-) TimerEvent: {}
+[8.564487] (-) TimerEvent: {}
+[8.665375] (-) TimerEvent: {}
+[8.766247] (-) TimerEvent: {}
+[8.867096] (-) TimerEvent: {}
+[8.968057] (-) TimerEvent: {}
+[9.068845] (-) TimerEvent: {}
+[9.169867] (-) TimerEvent: {}
+[9.270755] (-) TimerEvent: {}
+[9.371576] (-) TimerEvent: {}
+[9.472366] (-) TimerEvent: {}
+[9.573201] (-) TimerEvent: {}
+[9.673900] (-) TimerEvent: {}
+[9.774667] (-) TimerEvent: {}
+[9.875393] (-) TimerEvent: {}
+[9.976096] (-) TimerEvent: {}
+[10.076830] (-) TimerEvent: {}
+[10.177572] (-) TimerEvent: {}
+[10.278409] (-) TimerEvent: {}
+[10.379215] (-) TimerEvent: {}
+[10.479956] (-) TimerEvent: {}
+[10.580827] (-) TimerEvent: {}
+[10.681518] (-) TimerEvent: {}
+[10.782333] (-) TimerEvent: {}
+[10.883183] (-) TimerEvent: {}
+[10.984006] (-) TimerEvent: {}
+[11.084816] (-) TimerEvent: {}
+[11.185467] (-) TimerEvent: {}
+[11.286151] (-) TimerEvent: {}
+[11.386844] (-) TimerEvent: {}
+[11.487522] (-) TimerEvent: {}
+[11.588330] (-) TimerEvent: {}
+[11.689066] (-) TimerEvent: {}
+[11.790060] (-) TimerEvent: {}
+[11.891266] (-) TimerEvent: {}
+[11.992085] (-) TimerEvent: {}
+[12.092799] (-) TimerEvent: {}
+[12.193498] (-) TimerEvent: {}
+[12.294195] (-) TimerEvent: {}
+[12.395020] (-) TimerEvent: {}
+[12.495964] (-) TimerEvent: {}
+[12.596971] (-) TimerEvent: {}
+[12.697811] (-) TimerEvent: {}
+[12.798663] (-) TimerEvent: {}
+[12.899334] (-) TimerEvent: {}
+[13.000132] (-) TimerEvent: {}
+[13.100866] (-) TimerEvent: {}
+[13.201492] (-) TimerEvent: {}
+[13.302260] (-) TimerEvent: {}
+[13.403418] (-) TimerEvent: {}
+[13.504279] (-) TimerEvent: {}
+[13.605013] (-) TimerEvent: {}
+[13.705777] (-) TimerEvent: {}
+[13.806705] (-) TimerEvent: {}
+[13.907370] (-) TimerEvent: {}
+[14.008201] (-) TimerEvent: {}
+[14.108971] (-) TimerEvent: {}
+[14.209853] (-) TimerEvent: {}
+[14.310733] (-) TimerEvent: {}
+[14.411583] (-) TimerEvent: {}
+[14.513006] (-) TimerEvent: {}
+[14.613890] (-) TimerEvent: {}
+[14.714692] (-) TimerEvent: {}
+[14.815331] (-) TimerEvent: {}
+[14.916075] (-) TimerEvent: {}
+[15.016802] (-) TimerEvent: {}
+[15.117566] (-) TimerEvent: {}
+[15.218394] (-) TimerEvent: {}
+[15.319317] (-) TimerEvent: {}
+[15.420235] (-) TimerEvent: {}
+[15.521239] (-) TimerEvent: {}
+[15.622101] (-) TimerEvent: {}
+[15.722908] (-) TimerEvent: {}
+[15.823780] (-) TimerEvent: {}
+[15.924563] (-) TimerEvent: {}
+[16.025437] (-) TimerEvent: {}
+[16.126346] (-) TimerEvent: {}
+[16.227275] (-) TimerEvent: {}
+[16.328026] (-) TimerEvent: {}
+[16.429016] (-) TimerEvent: {}
+[16.529913] (-) TimerEvent: {}
+[16.630728] (-) TimerEvent: {}
+[16.731553] (-) TimerEvent: {}
+[16.832405] (-) TimerEvent: {}
+[16.933416] (-) TimerEvent: {}
+[17.034479] (-) TimerEvent: {}
+[17.135880] (-) TimerEvent: {}
+[17.236819] (-) TimerEvent: {}
+[17.337671] (-) TimerEvent: {}
+[17.438522] (-) TimerEvent: {}
+[17.539405] (-) TimerEvent: {}
+[17.640311] (-) TimerEvent: {}
+[17.742242] (-) TimerEvent: {}
+[17.843329] (-) TimerEvent: {}
+[17.944160] (-) TimerEvent: {}
+[18.044886] (-) TimerEvent: {}
+[18.145759] (-) TimerEvent: {}
+[18.246470] (-) TimerEvent: {}
+[18.347268] (-) TimerEvent: {}
+[18.448042] (-) TimerEvent: {}
+[18.548940] (-) TimerEvent: {}
+[18.650004] (-) TimerEvent: {}
+[18.750881] (-) TimerEvent: {}
+[18.851791] (-) TimerEvent: {}
+[18.952737] (-) TimerEvent: {}
+[19.053508] (-) TimerEvent: {}
+[19.154370] (-) TimerEvent: {}
+[19.255319] (-) TimerEvent: {}
+[19.356221] (-) TimerEvent: {}
+[19.457252] (-) TimerEvent: {}
+[19.558165] (-) TimerEvent: {}
+[19.659365] (-) TimerEvent: {}
+[19.760184] (-) TimerEvent: {}
+[19.861252] (-) TimerEvent: {}
+[19.962077] (-) TimerEvent: {}
+[20.063003] (-) TimerEvent: {}
+[20.163849] (-) TimerEvent: {}
+[20.264820] (-) TimerEvent: {}
+[20.365821] (-) TimerEvent: {}
+[20.466802] (-) TimerEvent: {}
+[20.567725] (-) TimerEvent: {}
+[20.668540] (-) TimerEvent: {}
+[20.769396] (-) TimerEvent: {}
+[20.870270] (-) TimerEvent: {}
+[20.971230] (-) TimerEvent: {}
+[21.072083] (-) TimerEvent: {}
+[21.173022] (-) TimerEvent: {}
+[21.273951] (-) TimerEvent: {}
+[21.374782] (-) TimerEvent: {}
+[21.475689] (-) TimerEvent: {}
+[21.576560] (-) TimerEvent: {}
+[21.677433] (-) TimerEvent: {}
+[21.778502] (-) TimerEvent: {}
+[21.879493] (-) TimerEvent: {}
+[21.980845] (-) TimerEvent: {}
+[22.081675] (-) TimerEvent: {}
+[22.182335] (-) TimerEvent: {}
+[22.283063] (-) TimerEvent: {}
+[22.383774] (-) TimerEvent: {}
+[22.484567] (-) TimerEvent: {}
+[22.585370] (-) TimerEvent: {}
+[22.686159] (-) TimerEvent: {}
+[22.787048] (-) TimerEvent: {}
+[22.887905] (-) TimerEvent: {}
+[22.988887] (-) TimerEvent: {}
+[23.089713] (-) TimerEvent: {}
+[23.190753] (-) TimerEvent: {}
+[23.291694] (-) TimerEvent: {}
+[23.392522] (-) TimerEvent: {}
+[23.493318] (-) TimerEvent: {}
+[23.594120] (-) TimerEvent: {}
+[23.694921] (-) TimerEvent: {}
+[23.795723] (-) TimerEvent: {}
+[23.896467] (-) TimerEvent: {}
+[23.997394] (-) TimerEvent: {}
+[24.098307] (-) TimerEvent: {}
+[24.199381] (-) TimerEvent: {}
+[24.300381] (-) TimerEvent: {}
+[24.401454] (-) TimerEvent: {}
+[24.502278] (-) TimerEvent: {}
+[24.603094] (-) TimerEvent: {}
+[24.703814] (-) TimerEvent: {}
+[24.804673] (-) TimerEvent: {}
+[24.905527] (-) TimerEvent: {}
+[25.006473] (-) TimerEvent: {}
+[25.107454] (-) TimerEvent: {}
+[25.208442] (-) TimerEvent: {}
+[25.309497] (-) TimerEvent: {}
+[25.410938] (-) TimerEvent: {}
+[25.511875] (-) TimerEvent: {}
+[25.612568] (-) TimerEvent: {}
+[25.713364] (-) TimerEvent: {}
+[25.814182] (-) TimerEvent: {}
+[25.914903] (-) TimerEvent: {}
+[26.015545] (-) TimerEvent: {}
+[26.116391] (-) TimerEvent: {}
+[26.217140] (-) TimerEvent: {}
+[26.317996] (-) TimerEvent: {}
+[26.418863] (-) TimerEvent: {}
+[26.519710] (-) TimerEvent: {}
+[26.620540] (-) TimerEvent: {}
+[26.721410] (-) TimerEvent: {}
+[26.822201] (-) TimerEvent: {}
+[26.922900] (-) TimerEvent: {}
+[27.023590] (-) TimerEvent: {}
+[27.124368] (-) TimerEvent: {}
+[27.225067] (-) TimerEvent: {}
+[27.325829] (-) TimerEvent: {}
+[27.426525] (-) TimerEvent: {}
+[27.527191] (-) TimerEvent: {}
+[27.627906] (-) TimerEvent: {}
+[27.728743] (-) TimerEvent: {}
+[27.829373] (-) TimerEvent: {}
+[27.930105] (-) TimerEvent: {}
+[28.030919] (-) TimerEvent: {}
+[28.131809] (-) TimerEvent: {}
+[28.232757] (-) TimerEvent: {}
+[28.333560] (-) TimerEvent: {}
+[28.434740] (-) TimerEvent: {}
+[28.535384] (-) TimerEvent: {}
+[28.636047] (-) TimerEvent: {}
+[28.736705] (-) TimerEvent: {}
+[28.837426] (-) TimerEvent: {}
+[28.938324] (-) TimerEvent: {}
+[29.039217] (-) TimerEvent: {}
+[29.140213] (-) TimerEvent: {}
+[29.241462] (-) TimerEvent: {}
+[29.342593] (-) TimerEvent: {}
+[29.443804] (-) TimerEvent: {}
+[29.544705] (-) TimerEvent: {}
+[29.645450] (-) TimerEvent: {}
+[29.746316] (-) TimerEvent: {}
+[29.847183] (-) TimerEvent: {}
+[29.948037] (-) TimerEvent: {}
+[30.048883] (-) TimerEvent: {}
+[30.149745] (-) TimerEvent: {}
+[30.250476] (-) TimerEvent: {}
+[30.351405] (-) TimerEvent: {}
+[30.452272] (-) TimerEvent: {}
+[30.553163] (-) TimerEvent: {}
+[30.654014] (-) TimerEvent: {}
+[30.754854] (-) TimerEvent: {}
+[30.855718] (-) TimerEvent: {}
+[30.956496] (-) TimerEvent: {}
+[31.057393] (-) TimerEvent: {}
+[31.158310] (-) TimerEvent: {}
+[31.259235] (-) TimerEvent: {}
+[31.360124] (-) TimerEvent: {}
+[31.460936] (-) TimerEvent: {}
+[31.561767] (-) TimerEvent: {}
+[31.662577] (-) TimerEvent: {}
+[31.763385] (-) TimerEvent: {}
+[31.864192] (-) TimerEvent: {}
+[31.964973] (-) TimerEvent: {}
+[32.065887] (-) TimerEvent: {}
+[32.167126] (-) TimerEvent: {}
+[32.268023] (-) TimerEvent: {}
+[32.369193] (-) TimerEvent: {}
+[32.469931] (-) TimerEvent: {}
+[32.570730] (-) TimerEvent: {}
+[32.671539] (-) TimerEvent: {}
+[32.772358] (-) TimerEvent: {}
+[32.873384] (-) TimerEvent: {}
+[32.974119] (-) TimerEvent: {}
+[33.045780] (radar_loc) StdoutLine: {'line': b'[100%] Linking CXX executable color_out_detector\n'}
+[33.074453] (-) TimerEvent: {}
+[33.175287] (-) TimerEvent: {}
+[33.276011] (-) TimerEvent: {}
+[33.376864] (-) TimerEvent: {}
+[33.477727] (-) TimerEvent: {}
+[33.578526] (-) TimerEvent: {}
+[33.679573] (-) TimerEvent: {}
+[33.780776] (-) TimerEvent: {}
+[33.881674] (-) TimerEvent: {}
+[33.982539] (-) TimerEvent: {}
+[34.083336] (-) TimerEvent: {}
+[34.184283] (-) TimerEvent: {}
+[34.285233] (-) TimerEvent: {}
+[34.386297] (-) TimerEvent: {}
+[34.487299] (-) TimerEvent: {}
+[34.588356] (-) TimerEvent: {}
+[34.689291] (-) TimerEvent: {}
+[34.790204] (-) TimerEvent: {}
+[34.891057] (-) TimerEvent: {}
+[34.991899] (-) TimerEvent: {}
+[35.092799] (-) TimerEvent: {}
+[35.193524] (-) TimerEvent: {}
+[35.294488] (-) TimerEvent: {}
+[35.395423] (-) TimerEvent: {}
+[35.496457] (-) TimerEvent: {}
+[35.597414] (-) TimerEvent: {}
+[35.698243] (-) TimerEvent: {}
+[35.799040] (-) TimerEvent: {}
+[35.899866] (-) TimerEvent: {}
+[36.000836] (-) TimerEvent: {}
+[36.090677] (radar_loc) StdoutLine: {'line': b'[100%] Built target color_out_detector\n'}
+[36.101182] (-) TimerEvent: {}
+[36.153442] (radar_loc) CommandEnded: {'returncode': 0}
+[36.158929] (radar_loc) JobProgress: {'identifier': 'radar_loc', 'progress': 'install'}
+[36.201584] (-) TimerEvent: {}
+[36.214456] (radar_loc) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ricky/ros2_ws/src/build/radar_loc'], 'cwd': '/home/ricky/ros2_ws/src/build/radar_loc', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CODEX_CI', '1'), ('USER', 'ricky'), ('LC_TIME', 'zh_CN.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'Codex Desktop'), ('CODEX_SHELL', '1'), ('XDG_SESSION_TYPE', 'x11'), ('NODE_REPL_TRUSTED_BROWSER_CLIENT_SHA256S', '9230e2bd8b24b7ac7a0ba6774c64bf0d78ecdabbdd91d0ed627b02a587bae2df'), ('LOG_FORMAT', 'json'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ricky'), ('CHROME_DESKTOP', 'chatgpt.desktop'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/ricky/ros2_ws'), ('DISABLE_AUTO_UPDATE', 'true'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1958'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '2502'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f'), ('_CONDA_ROOT', '/home/ricky/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '16502'), ('CODEX_PERMISSION_PROFILE', ':workspace'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('ZSH_TMUX_AUTOSTARTED', 'true'), ('LOGNAME', 'ricky'), ('JOURNAL_STREAM', '8:31762'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('USERNAME', 'ricky'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('NODE_REPL_TRUSTED_CODE_PATHS', '/home/ricky/.codex:/usr/lib/chatgpt/resources/cua_node/lib/node_modules'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/ricky/.codex/tmp/arg0/codex-arg0sMaMkQ:/home/ricky/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/opt/ros/humble/bin:/home/ricky/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ricky/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/usr/lib/chatgpt/resources'), ('SESSION_MANAGER', 'local/WP:@/tmp/.ICE-unix/2322,unix/WP:/tmp/.ICE-unix/2322'), ('CODEX_SESSION_ID', '01a01392-2df6-73c2-8ed8-5d686fc2edf1'), ('INVOCATION_ID', '6a7928488b6d423b8f8b5e983f72a339'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('BROWSER_USE_AVAILABLE_BACKENDS', 'chrome,iab'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/ricky/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:b7e409fa-5d4e-4b0e-a7cf-3664e652d08b'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '01a01392-2df6-73c2-8ed8-5d686fc2edf1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/ricky/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/ricky/ros2_ws/src/build/radar_loc'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CONDA_EXE', '/home/ricky/miniconda3/bin/conda'), ('ZSH_TMUX_AUTOSTART', 'false'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[36.266162] (radar_loc) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[36.268595] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/keyboard_straight\n'}
+[36.270144] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/serial_sender\n'}
+[36.270883] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/pick_sender\n'}
+[36.271989] (radar_loc) StdoutLine: {'line': b'-- Installing: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/color_out_detector\n'}
+[36.278292] (radar_loc) StdoutLine: {'line': b'-- Set runtime path of "/home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/color_out_detector" to ""\n'}
+[36.278987] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_demo\n'}
+[36.280730] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_view\n'}
+[36.282202] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/launch\n'}
+[36.285919] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/launch/real_radar.launch.py\n'}
+[36.286572] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/launch/__pycache__\n'}
+[36.286951] (radar_loc) StdoutLine: {'line': b'-- Installing: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/launch/__pycache__/real_radar.launch.cpython-310.pyc\n'}
+[36.287306] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/config\n'}
+[36.287773] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/config/calib.yaml\n'}
+[36.288172] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/rviz\n'}
+[36.288489] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/rviz/localization_windows.rviz\n'}
+[36.288837] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/calib_windows.py\n'}
+[36.289264] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/package_run_dependencies/radar_loc\n'}
+[36.289745] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/parent_prefix_path/radar_loc\n'}
+[36.290125] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/ament_prefix_path.sh\n'}
+[36.290422] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/ament_prefix_path.dsv\n'}
+[36.291585] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/path.sh\n'}
+[36.292933] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/path.dsv\n'}
+[36.293709] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.bash\n'}
+[36.294157] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.sh\n'}
+[36.296936] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.zsh\n'}
+[36.299280] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.dsv\n'}
+[36.299794] (radar_loc) StdoutLine: {'line': b'-- Installing: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/package.dsv\n'}
+[36.303110] (-) TimerEvent: {}
+[36.303461] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/packages/radar_loc\n'}
+[36.306194] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/cmake/radar_locConfig.cmake\n'}
+[36.308892] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/cmake/radar_locConfig-version.cmake\n'}
+[36.309739] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/package.xml\n'}
+[36.310170] (radar_loc) CommandEnded: {'returncode': 0}
+[36.403506] (-) TimerEvent: {}
+[36.415508] (radar_loc) JobEnded: {'identifier': 'radar_loc', 'rc': 0}
+[36.419862] (-) EventReactorShutdown: {}

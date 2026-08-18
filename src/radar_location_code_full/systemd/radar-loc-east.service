@@ -1,0 +1,18 @@
+[Unit]
+Description=PAVO2 radar localization - east field
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=ricky
+WorkingDirectory=/home/ricky/ros2_ws
+Environment=HOME=/home/ricky
+Environment=ROS_LOG_DIR=/home/ricky/.ros/log
+ExecStartPre=/usr/bin/test -c /dev/video0
+ExecStart=/home/ricky/ros2_ws/src/radar_location_code_full/scripts/start_east.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

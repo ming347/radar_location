@@ -1,0 +1,41 @@
+Consolidate compiler generated dependencies of target localize_demo
+[ 16%] Built target keyboard_straight
+[ 33%] Built target color_out_detector
+[ 66%] Built target localize_view
+[ 66%] Built target serial_sender
+[ 83%] Built target pick_sender
+[ 91%] Building CXX object CMakeFiles/localize_demo.dir/src/localize_demo.cpp.o
+[100%] Linking CXX executable localize_demo
+[100%] Built target localize_demo
+-- Install configuration: ""
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/keyboard_straight
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/serial_sender
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/pick_sender
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/color_out_detector
+-- Installing: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_demo
+-- Set runtime path of "/home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_demo" to ""
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_view
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/launch
+-- Installing: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/launch/real_radar.launch.py
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/launch/__pycache__
+-- Installing: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/launch/__pycache__/real_radar.launch.cpython-310.pyc
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/config
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/config/calib.yaml
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/rviz
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/rviz/localization_windows.rviz
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/calib_windows.py
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/package_run_dependencies/radar_loc
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/parent_prefix_path/radar_loc
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/ament_prefix_path.sh
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/path.sh
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/path.dsv
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.bash
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.sh
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.zsh
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.dsv
+-- Installing: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/package.dsv
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/packages/radar_loc
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/cmake/radar_locConfig.cmake
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/cmake/radar_locConfig-version.cmake
+-- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/package.xml

@@ -1,0 +1,42 @@
+[0.063s] Invoking command in '/home/ricky/ros2_ws/src/build/radar_loc': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ricky/ros2_ws/src/build/radar_loc -- -j24 -l24
+[0.369s] Consolidate compiler generated dependencies of target color_out_detector
+[0.417s] [ 16%] Built target pick_sender
+[0.423s] [ 33%] Built target keyboard_straight
+[0.427s] [ 50%] Built target serial_sender
+[0.432s] [ 66%] Built target localize_demo
+[0.456s] [ 83%] Built target localize_view
+[0.470s] [100%] Built target color_out_detector
+[0.551s] Invoked command in '/home/ricky/ros2_ws/src/build/radar_loc' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ricky/ros2_ws/src/build/radar_loc -- -j24 -l24
+[0.605s] Invoking command in '/home/ricky/ros2_ws/src/build/radar_loc': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ricky/ros2_ws/src/build/radar_loc
+[0.655s] -- Install configuration: ""
+[0.657s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/keyboard_straight
+[0.662s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/serial_sender
+[0.663s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/pick_sender
+[0.685s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/color_out_detector
+[0.685s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_demo
+[0.686s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_view
+[0.686s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/launch
+[0.686s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/launch/real_radar.launch.py
+[0.687s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/launch/__pycache__
+[0.687s] -- Installing: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/launch/__pycache__/real_radar.launch.cpython-310.pyc
+[0.687s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/config
+[0.688s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/config/calib.yaml
+[0.688s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/rviz
+[0.688s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/rviz/localization_windows.rviz
+[0.689s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/calib_windows.py
+[0.689s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/package_run_dependencies/radar_loc
+[0.689s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/parent_prefix_path/radar_loc
+[0.690s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/ament_prefix_path.sh
+[0.690s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/ament_prefix_path.dsv
+[0.690s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/path.sh
+[0.691s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/path.dsv
+[0.691s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.bash
+[0.692s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.sh
+[0.692s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.zsh
+[0.692s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.dsv
+[0.693s] -- Installing: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/package.dsv
+[0.693s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/packages/radar_loc
+[0.693s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/cmake/radar_locConfig.cmake
+[0.694s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/cmake/radar_locConfig-version.cmake
+[0.694s] -- Up-to-date: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/package.xml
+[0.734s] Invoked command in '/home/ricky/ros2_ws/src/build/radar_loc' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ricky/ros2_ws/src/build/radar_loc

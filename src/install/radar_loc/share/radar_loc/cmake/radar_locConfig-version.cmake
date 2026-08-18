@@ -1,0 +1,1 @@
+/home/ricky/ros2_ws/src/build/radar_loc/ament_cmake_core/radar_locConfig-version.cmake

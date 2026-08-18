@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=PAVO2 Radar Localization (East)
+Comment=Start east-field radar localization after graphical login
+Exec=/home/ricky/ros2_ws/src/radar_location_code_full/scripts/start_east.sh
+TryExec=/home/ricky/ros2_ws/src/radar_location_code_full/scripts/start_east.sh
+Terminal=false
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=10

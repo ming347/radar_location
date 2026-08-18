@@ -1,0 +1,113 @@
+[0.599s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'list', '--base-paths', 'src/radar_location_code_full']
+[0.599s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='list', build_base='build', ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['src/radar_location_code_full'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], topological_order=False, names_only=False, paths_only=False, topological_graph=False, topological_graph_dot=False, topological_graph_density=False, topological_graph_legend=False, topological_graph_dot_cluster=False, topological_graph_dot_include_skipped=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x774167b53100>, verb_extension=<colcon_package_information.verb.list.ListVerb object at 0x774167c4bb50>, main=<bound method ListVerb.main of <colcon_package_information.verb.list.ListVerb object at 0x774167c4bb50>>, mixin_verb=('list',))
+[1.578s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.579s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.579s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.580s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.580s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.580s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ricky/ros2_ws/src/radar_location_code_full'
+[1.581s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full) by extensions ['ignore', 'ignore_ament_install']
+[1.581s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full) by extension 'ignore'
+[1.582s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full) by extension 'ignore_ament_install'
+[1.582s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full) by extensions ['colcon_pkg']
+[1.582s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full) by extension 'colcon_pkg'
+[1.582s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full) by extensions ['colcon_meta']
+[1.583s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full) by extension 'colcon_meta'
+[1.583s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full) by extensions ['ros']
+[1.583s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full) by extension 'ros'
+[1.655s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full) by extensions ['cmake', 'python']
+[1.656s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full) by extension 'cmake'
+[1.656s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full) by extension 'python'
+[1.656s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full) by extensions ['python_setup_py']
+[1.657s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full) by extension 'python_setup_py'
+[1.657s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/config) by extensions ['ignore', 'ignore_ament_install']
+[1.658s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/config) by extension 'ignore'
+[1.658s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/config) by extension 'ignore_ament_install'
+[1.659s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/config) by extensions ['colcon_pkg']
+[1.659s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/config) by extension 'colcon_pkg'
+[1.659s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/config) by extensions ['colcon_meta']
+[1.659s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/config) by extension 'colcon_meta'
+[1.660s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/config) by extensions ['ros']
+[1.660s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/config) by extension 'ros'
+[1.660s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/config) by extensions ['cmake', 'python']
+[1.661s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/config) by extension 'cmake'
+[1.661s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/config) by extension 'python'
+[1.661s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/config) by extensions ['python_setup_py']
+[1.661s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/config) by extension 'python_setup_py'
+[1.662s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch) by extensions ['ignore', 'ignore_ament_install']
+[1.662s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch) by extension 'ignore'
+[1.662s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch) by extension 'ignore_ament_install'
+[1.663s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch) by extensions ['colcon_pkg']
+[1.663s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch) by extension 'colcon_pkg'
+[1.663s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch) by extensions ['colcon_meta']
+[1.663s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch) by extension 'colcon_meta'
+[1.664s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch) by extensions ['ros']
+[1.664s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch) by extension 'ros'
+[1.664s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch) by extensions ['cmake', 'python']
+[1.664s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch) by extension 'cmake'
+[1.664s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch) by extension 'python'
+[1.665s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch) by extensions ['python_setup_py']
+[1.665s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch) by extension 'python_setup_py'
+[1.665s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[1.666s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch/__pycache__) by extension 'ignore'
+[1.666s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch/__pycache__) by extension 'ignore_ament_install'
+[1.667s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch/__pycache__) by extensions ['colcon_pkg']
+[1.667s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch/__pycache__) by extension 'colcon_pkg'
+[1.667s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch/__pycache__) by extensions ['colcon_meta']
+[1.667s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch/__pycache__) by extension 'colcon_meta'
+[1.667s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch/__pycache__) by extensions ['ros']
+[1.668s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch/__pycache__) by extension 'ros'
+[1.668s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch/__pycache__) by extensions ['cmake', 'python']
+[1.668s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch/__pycache__) by extension 'cmake'
+[1.668s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch/__pycache__) by extension 'python'
+[1.669s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch/__pycache__) by extensions ['python_setup_py']
+[1.669s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/launch/__pycache__) by extension 'python_setup_py'
+[1.669s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/pavo2_ros2_v1.5.2) by extensions ['ignore', 'ignore_ament_install']
+[1.670s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/pavo2_ros2_v1.5.2) by extension 'ignore'
+[1.670s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/pavo2_ros2_v1.5.2) by extension 'ignore_ament_install'
+[1.670s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/pavo2_ros2_v1.5.2) by extensions ['colcon_pkg']
+[1.670s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/pavo2_ros2_v1.5.2) by extension 'colcon_pkg'
+[1.671s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/pavo2_ros2_v1.5.2) by extensions ['colcon_meta']
+[1.671s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/pavo2_ros2_v1.5.2) by extension 'colcon_meta'
+[1.671s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/pavo2_ros2_v1.5.2) by extensions ['ros']
+[1.671s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/pavo2_ros2_v1.5.2) by extension 'ros'
+[1.689s] DEBUG:colcon.colcon_core.package_identification:Package 'src/radar_location_code_full/pavo2_ros2_v1.5.2' with type 'ros.ament_cmake' and name 'pavo2_ros'
+[1.690s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/radar_loc) by extensions ['ignore', 'ignore_ament_install']
+[1.691s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/radar_loc) by extension 'ignore'
+[1.691s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/radar_loc) by extension 'ignore_ament_install'
+[1.692s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/radar_loc) by extensions ['colcon_pkg']
+[1.692s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/radar_loc) by extension 'colcon_pkg'
+[1.692s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/radar_loc) by extensions ['colcon_meta']
+[1.692s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/radar_loc) by extension 'colcon_meta'
+[1.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/radar_loc) by extensions ['ros']
+[1.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/radar_loc) by extension 'ros'
+[1.700s] DEBUG:colcon.colcon_core.package_identification:Package 'src/radar_location_code_full/radar_loc' with type 'ros.ament_cmake' and name 'radar_loc'
+[1.701s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts) by extensions ['ignore', 'ignore_ament_install']
+[1.701s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts) by extension 'ignore'
+[1.701s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts) by extension 'ignore_ament_install'
+[1.702s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts) by extensions ['colcon_pkg']
+[1.702s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts) by extension 'colcon_pkg'
+[1.702s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts) by extensions ['colcon_meta']
+[1.702s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts) by extension 'colcon_meta'
+[1.703s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts) by extensions ['ros']
+[1.703s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts) by extension 'ros'
+[1.703s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts) by extensions ['cmake', 'python']
+[1.703s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts) by extension 'cmake'
+[1.704s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts) by extension 'python'
+[1.704s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts) by extensions ['python_setup_py']
+[1.704s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts) by extension 'python_setup_py'
+[1.705s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[1.705s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts/__pycache__) by extension 'ignore'
+[1.705s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts/__pycache__) by extension 'ignore_ament_install'
+[1.706s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts/__pycache__) by extensions ['colcon_pkg']
+[1.706s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts/__pycache__) by extension 'colcon_pkg'
+[1.706s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts/__pycache__) by extensions ['colcon_meta']
+[1.706s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts/__pycache__) by extension 'colcon_meta'
+[1.706s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts/__pycache__) by extensions ['ros']
+[1.707s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts/__pycache__) by extension 'ros'
+[1.707s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts/__pycache__) by extensions ['cmake', 'python']
+[1.707s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts/__pycache__) by extension 'cmake'
+[1.707s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts/__pycache__) by extension 'python'
+[1.708s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts/__pycache__) by extensions ['python_setup_py']
+[1.708s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_location_code_full/scripts/__pycache__) by extension 'python_setup_py'
+[1.708s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults

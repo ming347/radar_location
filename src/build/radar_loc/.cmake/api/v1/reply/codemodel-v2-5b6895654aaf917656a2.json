@@ -1,0 +1,124 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-3fe05f57bd2606cda98e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "radar_loc",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "color_out_detector::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-color_out_detector-fc09426ae7333929a5e9.json",
+					"name" : "color_out_detector",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "keyboard_straight::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-keyboard_straight-f0e04dbc0fa9f5738c40.json",
+					"name" : "keyboard_straight",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "localize_demo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-localize_demo-c10b87fb52f5dc21540a.json",
+					"name" : "localize_demo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "localize_view::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-localize_view-3ded09d3efa882187862.json",
+					"name" : "localize_view",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pick_sender::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pick_sender-1e028783a96f0a2bc966.json",
+					"name" : "pick_sender",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "radar_loc_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-radar_loc_uninstall-5812fbf8783071930b7c.json",
+					"name" : "radar_loc_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "serial_sender::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-serial_sender-0c11c4f6c5f71d5f1079.json",
+					"name" : "serial_sender",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-37de7f451217992c1dec.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ricky/ros2_ws/src/build/radar_loc",
+		"source" : "/home/ricky/ros2_ws/src/radar_location_code_full/radar_loc"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

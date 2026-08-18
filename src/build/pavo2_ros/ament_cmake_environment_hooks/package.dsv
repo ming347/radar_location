@@ -1,0 +1,4 @@
+source;share/pavo2_ros/local_setup.bash
+source;share/pavo2_ros/local_setup.dsv
+source;share/pavo2_ros/local_setup.sh
+source;share/pavo2_ros/local_setup.zsh

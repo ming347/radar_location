@@ -1,0 +1,48 @@
+[0.009s] Invoking command in '/home/twod/ros2_ws/src/build/radar_loc': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/twod/ros2_ws/src/build/radar_loc -- -j16 -l16
+[0.076s] [35m[1mConsolidate compiler generated dependencies of target keyboard_straight[0m
+[0.076s] [35m[1mConsolidate compiler generated dependencies of target color_out_detector[0m
+[0.079s] [35m[1mConsolidate compiler generated dependencies of target serial_sender[0m
+[0.079s] [35m[1mConsolidate compiler generated dependencies of target localize_demo[0m
+[0.079s] [35m[1mConsolidate compiler generated dependencies of target localize_view[0m
+[0.116s] [ 30%] Built target keyboard_straight
+[0.116s] [ 40%] Built target color_out_detector
+[0.118s] [ 50%] [32mBuilding CXX object CMakeFiles/localize_view.dir/src/localize_view.cpp.o[0m
+[0.121s] [ 70%] Built target serial_sender
+[0.122s] [ 80%] [32mBuilding CXX object CMakeFiles/localize_demo.dir/src/localize_demo.cpp.o[0m
+[6.310s] [ 90%] [32m[1mLinking CXX executable localize_demo[0m
+[6.664s] [ 90%] Built target localize_demo
+[6.940s] [100%] [32m[1mLinking CXX executable localize_view[0m
+[7.482s] [100%] Built target localize_view
+[7.495s] Invoked command in '/home/twod/ros2_ws/src/build/radar_loc' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/twod/ros2_ws/src/build/radar_loc -- -j16 -l16
+[7.498s] Invoking command in '/home/twod/ros2_ws/src/build/radar_loc': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/twod/ros2_ws/src/build/radar_loc
+[7.509s] -- Install configuration: ""
+[7.510s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/keyboard_straight
+[7.510s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/serial_sender
+[7.511s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/color_out_detector
+[7.511s] -- Installing: /home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_demo
+[7.514s] -- Set runtime path of "/home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_demo" to ""
+[7.515s] -- Installing: /home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_view
+[7.517s] -- Set runtime path of "/home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_view" to ""
+[7.517s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/launch
+[7.517s] -- Installing: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/launch/real_radar.launch.py
+[7.517s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/launch/__pycache__
+[7.517s] -- Installing: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/launch/__pycache__/real_radar.launch.cpython-310.pyc
+[7.517s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/config
+[7.517s] -- Installing: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/config/calib.yaml
+[7.517s] -- Installing: /home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/calib_windows.py
+[7.518s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/package_run_dependencies/radar_loc
+[7.518s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/parent_prefix_path/radar_loc
+[7.518s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/environment/ament_prefix_path.sh
+[7.518s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/environment/ament_prefix_path.dsv
+[7.518s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/environment/path.sh
+[7.518s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/environment/path.dsv
+[7.518s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.bash
+[7.518s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.sh
+[7.518s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.zsh
+[7.518s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.dsv
+[7.518s] -- Installing: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/package.dsv
+[7.518s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/packages/radar_loc
+[7.518s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/cmake/radar_locConfig.cmake
+[7.518s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/cmake/radar_locConfig-version.cmake
+[7.518s] -- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/package.xml
+[7.520s] Invoked command in '/home/twod/ros2_ws/src/build/radar_loc' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/twod/ros2_ws/src/build/radar_loc

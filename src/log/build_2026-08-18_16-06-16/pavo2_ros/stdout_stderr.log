@@ -1,0 +1,33 @@
+[ 33%] Built target pavo2_pcd2_node
+[ 66%] Built target pavo2_pcd_node
+[100%] Built target pavo2_scan_node
+-- Install configuration: "Release"
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_scan_node
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_pcd_node
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_pcd2_node
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_scan_view.launch.py
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd2.launch.py
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd2_view.launch.py
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd.launch.py
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd_view.launch.py
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_scan.launch.py
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_pcd.rviz
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_scan.rviz
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_pcd2.rviz
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/package_run_dependencies/pavo2_ros
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/parent_prefix_path/pavo2_ros
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/ament_prefix_path.sh
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/path.sh
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/path.dsv
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.bash
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.sh
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.zsh
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.dsv
+-- Installing: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.dsv
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/packages/pavo2_ros
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/cmake/pavo2_rosConfig.cmake
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/cmake/pavo2_rosConfig-version.cmake
+-- Up-to-date: /home/ricky/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.xml

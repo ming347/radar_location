@@ -1,0 +1,60 @@
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+-- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/ricky/ros2_ws/src/build/radar_loc
+Consolidate compiler generated dependencies of target keyboard_straight
+Consolidate compiler generated dependencies of target serial_sender
+Consolidate compiler generated dependencies of target color_out_detector
+Consolidate compiler generated dependencies of target localize_demo
+Consolidate compiler generated dependencies of target pick_sender
+Consolidate compiler generated dependencies of target localize_view
+[ 16%] Built target keyboard_straight
+[ 25%] Building CXX object CMakeFiles/serial_sender.dir/src/serial_sender.cpp.o
+[ 50%] Built target color_out_detector
+[ 58%] Built target localize_demo
+[ 75%] Built target pick_sender
+[ 91%] Built target localize_view
+[100%] Linking CXX executable serial_sender
+[100%] Built target serial_sender
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/keyboard_straight
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/serial_sender
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/pick_sender
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/color_out_detector
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_demo
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_view
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/launch/__pycache__/real_radar.launch.cpython-310.pyc
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/launch/real_radar.launch.py
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/config/calib.yaml
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/rviz/localization_windows.rviz
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/lib/radar_loc/calib_windows.py
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/package_run_dependencies/radar_loc
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/parent_prefix_path/radar_loc
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/path.sh
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/environment/path.dsv
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.bash
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.sh
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.zsh
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.dsv
+-- Symlinking: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/package.dsv
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/packages/radar_loc
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/cmake/radar_locConfig.cmake
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/cmake/radar_locConfig-version.cmake
+-- Up-to-date symlink: /home/ricky/ros2_ws/src/install/radar_loc/share/radar_loc/package.xml

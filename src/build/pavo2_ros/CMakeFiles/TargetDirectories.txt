@@ -1,0 +1,12 @@
+/home/ricky/ros2_ws/src/build/pavo2_ros/CMakeFiles/uninstall.dir
+/home/ricky/ros2_ws/src/build/pavo2_ros/CMakeFiles/pavo2_ros_uninstall.dir
+/home/ricky/ros2_ws/src/build/pavo2_ros/CMakeFiles/pavo2_scan_node.dir
+/home/ricky/ros2_ws/src/build/pavo2_ros/CMakeFiles/pavo2_pcd_node.dir
+/home/ricky/ros2_ws/src/build/pavo2_ros/CMakeFiles/pavo2_pcd2_node.dir
+/home/ricky/ros2_ws/src/build/pavo2_ros/CMakeFiles/test.dir
+/home/ricky/ros2_ws/src/build/pavo2_ros/CMakeFiles/edit_cache.dir
+/home/ricky/ros2_ws/src/build/pavo2_ros/CMakeFiles/rebuild_cache.dir
+/home/ricky/ros2_ws/src/build/pavo2_ros/CMakeFiles/list_install_components.dir
+/home/ricky/ros2_ws/src/build/pavo2_ros/CMakeFiles/install.dir
+/home/ricky/ros2_ws/src/build/pavo2_ros/CMakeFiles/install/local.dir
+/home/ricky/ros2_ws/src/build/pavo2_ros/CMakeFiles/install/strip.dir

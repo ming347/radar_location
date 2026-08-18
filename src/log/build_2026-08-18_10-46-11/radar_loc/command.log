@@ -1,0 +1,4 @@
+Invoking command in '/home/twod/ros2_ws/src/build/radar_loc': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/twod/ros2_ws/src/build/radar_loc -- -j16 -l16
+Invoked command in '/home/twod/ros2_ws/src/build/radar_loc' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/twod/ros2_ws/src/build/radar_loc -- -j16 -l16
+Invoking command in '/home/twod/ros2_ws/src/build/radar_loc': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/twod/ros2_ws/src/build/radar_loc
+Invoked command in '/home/twod/ros2_ws/src/build/radar_loc' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/twod/ros2_ws/src/build/radar_loc

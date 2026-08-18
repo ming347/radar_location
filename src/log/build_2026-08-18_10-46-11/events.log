@@ -1,0 +1,177 @@
+[0.000000] (-) TimerEvent: {}
+[0.000165] (pavo2_ros) JobQueued: {'identifier': 'pavo2_ros', 'dependencies': OrderedDict()}
+[0.000633] (radar_loc) JobQueued: {'identifier': 'radar_loc', 'dependencies': OrderedDict()}
+[0.000728] (pavo2_ros) JobStarted: {'identifier': 'pavo2_ros'}
+[0.006286] (radar_loc) JobStarted: {'identifier': 'radar_loc'}
+[0.008850] (pavo2_ros) JobProgress: {'identifier': 'pavo2_ros', 'progress': 'cmake'}
+[0.010309] (pavo2_ros) JobProgress: {'identifier': 'pavo2_ros', 'progress': 'build'}
+[0.011913] (pavo2_ros) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/twod/ros2_ws/src/build/pavo2_ros', '--', '-j16', '-l16'], 'cwd': '/home/twod/ros2_ws/src/build/pavo2_ros', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'twod'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/twod'), ('CONDA_SHLVL', '0'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/twod/.nvm/versions/node/v24.19.0/bin'), ('NVM_INC', '/home/twod/.nvm/versions/node/v24.19.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1148'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aae02dca5e88b5d69efa5f7e6a83c287'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/twod/miniconda3'), ('NVM_DIR', '/home/twod/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'twod'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'twod'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/twod/miniconda3/condabin:/opt/ros/humble/bin:/home/twod/.nvm/versions/node/v24.19.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/twod-LattePanda-Sigma:@/tmp/.ICE-unix/1148,unix/twod-LattePanda-Sigma:/tmp/.ICE-unix/1148'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/257e4b4f_38e7_40b8_ba49_7985fa185866'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.GOQ7T3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.113'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/twod/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('_CONDA_EXE', '/home/twod/miniconda3/bin/conda'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/twod/ros2_ws/src/build/pavo2_ros'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/twod/miniconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aae02dca5e88b5d69efa5f7e6a83c287'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.013357] (radar_loc) JobProgress: {'identifier': 'radar_loc', 'progress': 'cmake'}
+[0.014188] (radar_loc) JobProgress: {'identifier': 'radar_loc', 'progress': 'build'}
+[0.014217] (radar_loc) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/twod/ros2_ws/src/build/radar_loc', '--', '-j16', '-l16'], 'cwd': '/home/twod/ros2_ws/src/build/radar_loc', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'twod'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/twod'), ('CONDA_SHLVL', '0'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/twod/.nvm/versions/node/v24.19.0/bin'), ('NVM_INC', '/home/twod/.nvm/versions/node/v24.19.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1148'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aae02dca5e88b5d69efa5f7e6a83c287'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/twod/miniconda3'), ('NVM_DIR', '/home/twod/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'twod'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'twod'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/twod/miniconda3/condabin:/opt/ros/humble/bin:/home/twod/.nvm/versions/node/v24.19.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/twod-LattePanda-Sigma:@/tmp/.ICE-unix/1148,unix/twod-LattePanda-Sigma:/tmp/.ICE-unix/1148'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/257e4b4f_38e7_40b8_ba49_7985fa185866'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.GOQ7T3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.113'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/twod/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('_CONDA_EXE', '/home/twod/miniconda3/bin/conda'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/twod/ros2_ws/src/build/radar_loc'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/twod/miniconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aae02dca5e88b5d69efa5f7e6a83c287'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.082512] (radar_loc) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target keyboard_straight\x1b[0m\n'}
+[0.082731] (radar_loc) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target color_out_detector\x1b[0m\n'}
+[0.085130] (radar_loc) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target serial_sender\x1b[0m\n'}
+[0.085309] (radar_loc) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target localize_demo\x1b[0m\n'}
+[0.085533] (radar_loc) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target localize_view\x1b[0m\n'}
+[0.086084] (pavo2_ros) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target pavo2_pcd2_node\x1b[0m\n'}
+[0.086352] (pavo2_ros) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target pavo2_pcd_node\x1b[0m\n'}
+[0.093337] (pavo2_ros) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target pavo2_scan_node\x1b[0m\n'}
+[0.099891] (-) TimerEvent: {}
+[0.122238] (radar_loc) StdoutLine: {'line': b'[ 30%] Built target keyboard_straight\n'}
+[0.122555] (radar_loc) StdoutLine: {'line': b'[ 40%] Built target color_out_detector\n'}
+[0.124660] (radar_loc) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/localize_view.dir/src/localize_view.cpp.o\x1b[0m\n'}
+[0.127602] (radar_loc) StdoutLine: {'line': b'[ 70%] Built target serial_sender\n'}
+[0.128213] (radar_loc) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/localize_demo.dir/src/localize_demo.cpp.o\x1b[0m\n'}
+[0.136698] (pavo2_ros) StdoutLine: {'line': b'[ 33%] Built target pavo2_pcd2_node\n'}
+[0.137029] (pavo2_ros) StdoutLine: {'line': b'[ 66%] Built target pavo2_pcd_node\n'}
+[0.138464] (pavo2_ros) StdoutLine: {'line': b'[100%] Built target pavo2_scan_node\n'}
+[0.150323] (pavo2_ros) CommandEnded: {'returncode': 0}
+[0.151573] (pavo2_ros) JobProgress: {'identifier': 'pavo2_ros', 'progress': 'install'}
+[0.159915] (pavo2_ros) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/twod/ros2_ws/src/build/pavo2_ros'], 'cwd': '/home/twod/ros2_ws/src/build/pavo2_ros', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'twod'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/twod'), ('CONDA_SHLVL', '0'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/twod/.nvm/versions/node/v24.19.0/bin'), ('NVM_INC', '/home/twod/.nvm/versions/node/v24.19.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1148'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aae02dca5e88b5d69efa5f7e6a83c287'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/twod/miniconda3'), ('NVM_DIR', '/home/twod/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'twod'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'twod'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/twod/miniconda3/condabin:/opt/ros/humble/bin:/home/twod/.nvm/versions/node/v24.19.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/twod-LattePanda-Sigma:@/tmp/.ICE-unix/1148,unix/twod-LattePanda-Sigma:/tmp/.ICE-unix/1148'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/257e4b4f_38e7_40b8_ba49_7985fa185866'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.GOQ7T3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.113'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/twod/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('_CONDA_EXE', '/home/twod/miniconda3/bin/conda'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/twod/ros2_ws/src/build/pavo2_ros'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/twod/miniconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aae02dca5e88b5d69efa5f7e6a83c287'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.166204] (pavo2_ros) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[0.166592] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_scan_node\n'}
+[0.166778] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_pcd_node\n'}
+[0.167331] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/lib/pavo2_ros/pavo2_pcd2_node\n'}
+[0.167512] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch\n'}
+[0.167607] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_scan.launch.py\n'}
+[0.167682] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd2.launch.py\n'}
+[0.167750] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd.launch.py\n'}
+[0.167816] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_scan_view.launch.py\n'}
+[0.167882] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd_view.launch.py\n'}
+[0.167952] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/launch/pavo2_pcd2_view.launch.py\n'}
+[0.168160] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz\n'}
+[0.168234] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_scan.rviz\n'}
+[0.168300] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_pcd2.rviz\n'}
+[0.168363] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/rviz/pavo2_pcd.rviz\n'}
+[0.168424] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/package_run_dependencies/pavo2_ros\n'}
+[0.168487] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/parent_prefix_path/pavo2_ros\n'}
+[0.168548] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/ament_prefix_path.sh\n'}
+[0.168609] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/ament_prefix_path.dsv\n'}
+[0.168671] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/path.sh\n'}
+[0.168732] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/environment/path.dsv\n'}
+[0.168794] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.bash\n'}
+[0.168861] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.sh\n'}
+[0.168926] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.zsh\n'}
+[0.169338] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/local_setup.dsv\n'}
+[0.169429] (pavo2_ros) StdoutLine: {'line': b'-- Installing: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.dsv\n'}
+[0.169777] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/ament_index/resource_index/packages/pavo2_ros\n'}
+[0.169847] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/cmake/pavo2_rosConfig.cmake\n'}
+[0.169913] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/cmake/pavo2_rosConfig-version.cmake\n'}
+[0.170167] (pavo2_ros) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/pavo2_ros/share/pavo2_ros/package.xml\n'}
+[0.170240] (pavo2_ros) CommandEnded: {'returncode': 0}
+[0.184712] (pavo2_ros) JobEnded: {'identifier': 'pavo2_ros', 'rc': 0}
+[0.200014] (-) TimerEvent: {}
+[0.300439] (-) TimerEvent: {}
+[0.400865] (-) TimerEvent: {}
+[0.501281] (-) TimerEvent: {}
+[0.601602] (-) TimerEvent: {}
+[0.701936] (-) TimerEvent: {}
+[0.802193] (-) TimerEvent: {}
+[0.902489] (-) TimerEvent: {}
+[1.002816] (-) TimerEvent: {}
+[1.103102] (-) TimerEvent: {}
+[1.203360] (-) TimerEvent: {}
+[1.303741] (-) TimerEvent: {}
+[1.404010] (-) TimerEvent: {}
+[1.504258] (-) TimerEvent: {}
+[1.604566] (-) TimerEvent: {}
+[1.704913] (-) TimerEvent: {}
+[1.805164] (-) TimerEvent: {}
+[1.905436] (-) TimerEvent: {}
+[2.005786] (-) TimerEvent: {}
+[2.106092] (-) TimerEvent: {}
+[2.206352] (-) TimerEvent: {}
+[2.306683] (-) TimerEvent: {}
+[2.407032] (-) TimerEvent: {}
+[2.507271] (-) TimerEvent: {}
+[2.607609] (-) TimerEvent: {}
+[2.707963] (-) TimerEvent: {}
+[2.808308] (-) TimerEvent: {}
+[2.908659] (-) TimerEvent: {}
+[3.009018] (-) TimerEvent: {}
+[3.109392] (-) TimerEvent: {}
+[3.209750] (-) TimerEvent: {}
+[3.310050] (-) TimerEvent: {}
+[3.410348] (-) TimerEvent: {}
+[3.510664] (-) TimerEvent: {}
+[3.610983] (-) TimerEvent: {}
+[3.711283] (-) TimerEvent: {}
+[3.811578] (-) TimerEvent: {}
+[3.911899] (-) TimerEvent: {}
+[4.012242] (-) TimerEvent: {}
+[4.112514] (-) TimerEvent: {}
+[4.212786] (-) TimerEvent: {}
+[4.313054] (-) TimerEvent: {}
+[4.413329] (-) TimerEvent: {}
+[4.513605] (-) TimerEvent: {}
+[4.613886] (-) TimerEvent: {}
+[4.714171] (-) TimerEvent: {}
+[4.814454] (-) TimerEvent: {}
+[4.914732] (-) TimerEvent: {}
+[5.015021] (-) TimerEvent: {}
+[5.115295] (-) TimerEvent: {}
+[5.215555] (-) TimerEvent: {}
+[5.315816] (-) TimerEvent: {}
+[5.416096] (-) TimerEvent: {}
+[5.516375] (-) TimerEvent: {}
+[5.616654] (-) TimerEvent: {}
+[5.716934] (-) TimerEvent: {}
+[5.817231] (-) TimerEvent: {}
+[5.917611] (-) TimerEvent: {}
+[6.017964] (-) TimerEvent: {}
+[6.118200] (-) TimerEvent: {}
+[6.218463] (-) TimerEvent: {}
+[6.316392] (radar_loc) StdoutLine: {'line': b'[ 90%] \x1b[32m\x1b[1mLinking CXX executable localize_demo\x1b[0m\n'}
+[6.318579] (-) TimerEvent: {}
+[6.418943] (-) TimerEvent: {}
+[6.519384] (-) TimerEvent: {}
+[6.619822] (-) TimerEvent: {}
+[6.670498] (radar_loc) StdoutLine: {'line': b'[ 90%] Built target localize_demo\n'}
+[6.720048] (-) TimerEvent: {}
+[6.820477] (-) TimerEvent: {}
+[6.920930] (-) TimerEvent: {}
+[6.946256] (radar_loc) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable localize_view\x1b[0m\n'}
+[7.021194] (-) TimerEvent: {}
+[7.121699] (-) TimerEvent: {}
+[7.222127] (-) TimerEvent: {}
+[7.322550] (-) TimerEvent: {}
+[7.423002] (-) TimerEvent: {}
+[7.488380] (radar_loc) StdoutLine: {'line': b'[100%] Built target localize_view\n'}
+[7.501183] (radar_loc) CommandEnded: {'returncode': 0}
+[7.502861] (radar_loc) JobProgress: {'identifier': 'radar_loc', 'progress': 'install'}
+[7.503618] (radar_loc) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/twod/ros2_ws/src/build/radar_loc'], 'cwd': '/home/twod/ros2_ws/src/build/radar_loc', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'twod'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/twod'), ('CONDA_SHLVL', '0'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/twod/.nvm/versions/node/v24.19.0/bin'), ('NVM_INC', '/home/twod/.nvm/versions/node/v24.19.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1148'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aae02dca5e88b5d69efa5f7e6a83c287'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/twod/miniconda3'), ('NVM_DIR', '/home/twod/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'twod'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'twod'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/twod/miniconda3/condabin:/opt/ros/humble/bin:/home/twod/.nvm/versions/node/v24.19.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/twod-LattePanda-Sigma:@/tmp/.ICE-unix/1148,unix/twod-LattePanda-Sigma:/tmp/.ICE-unix/1148'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/257e4b4f_38e7_40b8_ba49_7985fa185866'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.GOQ7T3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.113'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/twod/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('_CONDA_EXE', '/home/twod/miniconda3/bin/conda'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/twod/ros2_ws/src/build/radar_loc'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/twod/miniconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=aae02dca5e88b5d69efa5f7e6a83c287'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[7.515611] (radar_loc) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.516277] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/keyboard_straight\n'}
+[7.516871] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/serial_sender\n'}
+[7.517282] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/color_out_detector\n'}
+[7.517756] (radar_loc) StdoutLine: {'line': b'-- Installing: /home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_demo\n'}
+[7.520877] (radar_loc) StdoutLine: {'line': b'-- Set runtime path of "/home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_demo" to ""\n'}
+[7.521269] (radar_loc) StdoutLine: {'line': b'-- Installing: /home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_view\n'}
+[7.523062] (-) TimerEvent: {}
+[7.523385] (radar_loc) StdoutLine: {'line': b'-- Set runtime path of "/home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/localize_view" to ""\n'}
+[7.523484] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/launch\n'}
+[7.523565] (radar_loc) StdoutLine: {'line': b'-- Installing: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/launch/real_radar.launch.py\n'}
+[7.523639] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/launch/__pycache__\n'}
+[7.523693] (radar_loc) StdoutLine: {'line': b'-- Installing: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/launch/__pycache__/real_radar.launch.cpython-310.pyc\n'}
+[7.523774] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/config\n'}
+[7.523831] (radar_loc) StdoutLine: {'line': b'-- Installing: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/config/calib.yaml\n'}
+[7.523928] (radar_loc) StdoutLine: {'line': b'-- Installing: /home/twod/ros2_ws/src/install/radar_loc/lib/radar_loc/calib_windows.py\n'}
+[7.524111] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/package_run_dependencies/radar_loc\n'}
+[7.524221] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/parent_prefix_path/radar_loc\n'}
+[7.524283] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/environment/ament_prefix_path.sh\n'}
+[7.524361] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/environment/ament_prefix_path.dsv\n'}
+[7.524469] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/environment/path.sh\n'}
+[7.524525] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/environment/path.dsv\n'}
+[7.524558] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.bash\n'}
+[7.524589] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.sh\n'}
+[7.524634] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.zsh\n'}
+[7.524686] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/local_setup.dsv\n'}
+[7.524766] (radar_loc) StdoutLine: {'line': b'-- Installing: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/package.dsv\n'}
+[7.524822] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/ament_index/resource_index/packages/radar_loc\n'}
+[7.524870] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/cmake/radar_locConfig.cmake\n'}
+[7.524935] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/cmake/radar_locConfig-version.cmake\n'}
+[7.524995] (radar_loc) StdoutLine: {'line': b'-- Up-to-date: /home/twod/ros2_ws/src/install/radar_loc/share/radar_loc/package.xml\n'}
+[7.526719] (radar_loc) CommandEnded: {'returncode': 0}
+[7.534183] (radar_loc) JobEnded: {'identifier': 'radar_loc', 'rc': 0}
+[7.534566] (-) EventReactorShutdown: {}
